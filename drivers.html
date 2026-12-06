@@ -26,7 +26,7 @@
 
         .card-img {
             transition: transform 0.4s ease;
-            transform-origin: right bottom;
+            transform-origin: right top;
         }
 
         .card:hover,
@@ -48,6 +48,28 @@
                 transition: none;
             }
         }
+
+        /* smaller navbar on phones */
+        @media (max-width: 600px) {
+            .nav {
+                padding: 0 14px !important;
+                height: 52px !important;
+            }
+
+            .nav-logo {
+                width: 48px !important;
+            }
+
+            .nav-links {
+                gap: 14px !important;
+                font-size: 10px !important;
+            }
+
+            .nav-link {
+                letter-spacing: 0.04em !important;
+                padding-bottom: 2px !important;
+            }
+        }
     </style>
 </head>
 
@@ -55,12 +77,12 @@
     style="margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; background-color: #15151e; min-height: 100vh; color: #fff;">
 
     <!-- NAV -->
-    <nav
+    <nav class="nav"
         style="position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 0 32px; height: 64px; background-color: #0d0d12; border-bottom: 3px solid #e10600;">
         <a href="index.html">
-            <img style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
+            <img class="nav-logo" style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
         </a>
-        <div style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
+        <div class="nav-links" style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
             <a class="nav-link" href="schedule.html"
                 style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">SCHEDULE</a>
             <a class="nav-link" href="teams.html"
@@ -86,7 +108,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/1.png" alt="George Russell">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -111,7 +133,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/2.png" alt="Kimi Antonelli">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -136,7 +158,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/3.png" alt="Charles Leclerc">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -161,7 +183,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/4.png" alt="Lewis Hamilton">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -186,7 +208,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/5.png" alt="Max Verstappen">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -211,7 +233,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/6.png" alt="Isack Hadjar">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -236,7 +258,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/7.png" alt="Lando Norris">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -261,7 +283,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/8.png" alt="Oscar Piastri">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -286,7 +308,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/9.png" alt="Liam Lawson">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -311,7 +333,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/10.png" alt="Arvid Lindblad">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -336,7 +358,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/11.png" alt="Pierre Gasly">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -361,7 +383,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/12.png" alt="Franco Colapinto">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -386,7 +408,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/13.png" alt="Oliver Bearman">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -411,7 +433,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/14.png" alt="Rafael Camara">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -436,7 +458,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/15.png" alt="Nico Hulkenberg">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -461,7 +483,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/16.png" alt="Gabriel Bortoleto">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -486,7 +508,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/17.png" alt="Carlos Sainz">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -511,7 +533,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/18.png" alt="Alexander Albon">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -536,7 +558,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/19.png" alt="Fernando Alonso">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -561,7 +583,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/20.png" alt="Lance Stroll">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -586,7 +608,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/21.png" alt="Sergio Perez">
                 <div style="position: relative; padding: 22px 24px;">
                     <p
@@ -611,7 +633,7 @@
                     style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
                 </div>
                 <img class="card-img"
-                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    style="position: absolute; right: -4%; top: 12%; height: 138%; width: auto; max-width: none; display: block;"
                     src="./assets/images/drivers/22.png" alt="Valtteri Bottas">
                 <div style="position: relative; padding: 22px 24px;">
                     <p

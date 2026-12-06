@@ -11,6 +11,15 @@
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap"
         rel="stylesheet">
     <style>
+        .nav-link {
+            border-bottom: 3px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            border-bottom-color: #e10600;
+        }
+
         .card {
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
@@ -49,30 +58,54 @@
                 transition: none;
             }
         }
+
+        /* smaller navbar on phones */
+        @media (max-width: 600px) {
+            .nav {
+                padding: 0 14px !important;
+                height: 52px !important;
+            }
+
+            .nav-logo {
+                width: 48px !important;
+            }
+
+            .nav-links {
+                gap: 14px !important;
+                font-size: 10px !important;
+            }
+
+            .nav-link {
+                letter-spacing: 0.04em !important;
+                padding-bottom: 2px !important;
+            }
+        }
     </style>
 </head>
 
 <body
-    style="margin: 0; padding: 0; box-sizing: border-box; font-family: 'Orbitron', sans-serif; background-color: #15151e; min-height: 100vh; color: #fff;">
-    <nav
+    style="margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; background-color: #15151e; min-height: 100vh; color: #fff;">
+    <nav class="nav"
         style="position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 0 32px; height: 64px; background-color: #0d0d12; border-bottom: 3px solid #e10600;">
         <a href="index.html">
-            <img style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
+            <img class="nav-logo" style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
         </a>
-        <div style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
-            <a href="schedule.html"
-                style="text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px; border-bottom: 3px solid #e10600;">SCHEDULE</a>
-            <a href="teams.html"
-                style="text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px; border-bottom: 3px solid transparent;">TEAMS</a>
-            <a href="drivers.html"
-                style="text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px; border-bottom: 3px solid transparent;">DRIVERS</a>
+        <div class="nav-links" style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
+            <a class="nav-link" href="schedule.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px; border-bottom-color: #e10600;">SCHEDULE</a>
+            <a class="nav-link" href="teams.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">TEAMS</a>
+            <a class="nav-link" href="drivers.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">DRIVERS</a>
         </div>
     </nav>
 
     <main style="max-width: 1400px; margin: 0 auto; padding: 48px 32px 80px;">
         <h1
-            style="margin: 0 0 40px; font-size: 3rem; font-weight: 900; padding-left: 18px; border-left: 8px solid #e10600; line-height: 1;">
-            SCHEDULE</h1>
+            style="font-family: 'Orbitron', sans-serif; margin: 0 0 16px; font-size: 3rem; font-weight: 900; padding-left: 18px; border-left: 8px solid #e10600; line-height: 1;">
+            SCHEDULE 2026</h1>
+        <p style="margin: 0 0 40px; padding-left: 26px; color: #b4b4c2; font-size: 1rem;">Follow every race on the 2026
+            Formula 1 calendar.</p>
 
         <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px;">
             <!-- card start -->
@@ -80,7 +113,7 @@
                 style="position: relative; display: flex; flex-direction: column; background-color: #1f1f2b; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none;">
                 <div style="position: relative; aspect-ratio: 16 / 10; background-color: #000; overflow: hidden;">
                     <span
-                        style="position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
+                        style="font-family: 'Orbitron', sans-serif; position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
                         15</span>
                     <img class="card-img" style="width: 100%; height: 100%; object-fit: cover; display: block;"
                         src="./assets/images/italy.avif" alt="Italy Race Track Image">
@@ -90,7 +123,7 @@
                 </div>
                 <div style="padding: 8px 20px 22px;">
                     <p style="margin: 0 0 6px; color: #9a9aab; font-size: 13px; font-weight: 600;">05 - 07 Sep</p>
-                    <h2 style="margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Italy</h2>
+                    <h2 style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Italy</h2>
                 </div>
                 <span class="card-bar"
                     style="position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background-color: #e10600;"></span>
@@ -102,7 +135,7 @@
                 style="position: relative; display: flex; flex-direction: column; background-color: #1f1f2b; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none;">
                 <div style="position: relative; aspect-ratio: 16 / 10; background-color: #000; overflow: hidden;">
                     <span
-                        style="position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
+                        style="font-family: 'Orbitron', sans-serif; position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
                         16</span>
                     <img class="card-img" style="width: 100%; height: 100%; object-fit: cover; display: block;"
                         src="./assets/images/singapore.avif" alt="Singapore Race Track Image">
@@ -112,7 +145,7 @@
                 </div>
                 <div style="padding: 8px 20px 22px;">
                     <p style="margin: 0 0 6px; color: #9a9aab; font-size: 13px; font-weight: 600;">19 - 21 Sep</p>
-                    <h2 style="margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Singapore</h2>
+                    <h2 style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Singapore</h2>
                 </div>
                 <span class="card-bar"
                     style="position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background-color: #e10600;"></span>
@@ -124,7 +157,7 @@
                 style="position: relative; display: flex; flex-direction: column; background-color: #1f1f2b; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none;">
                 <div style="position: relative; aspect-ratio: 16 / 10; background-color: #000; overflow: hidden;">
                     <span
-                        style="position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
+                        style="font-family: 'Orbitron', sans-serif; position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
                         17</span>
                     <img class="card-img" style="width: 100%; height: 100%; object-fit: cover; display: block;"
                         src="./assets/images/japan.avif" alt="Japan Race Track Image">
@@ -134,7 +167,7 @@
                 </div>
                 <div style="padding: 8px 20px 22px;">
                     <p style="margin: 0 0 6px; color: #9a9aab; font-size: 13px; font-weight: 600;">03 - 05 Oct</p>
-                    <h2 style="margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Japan</h2>
+                    <h2 style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Japan</h2>
                 </div>
                 <span class="card-bar"
                     style="position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background-color: #e10600;"></span>
@@ -146,7 +179,7 @@
                 style="position: relative; display: flex; flex-direction: column; background-color: #1f1f2b; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none;">
                 <div style="position: relative; aspect-ratio: 16 / 10; background-color: #000; overflow: hidden;">
                     <span
-                        style="position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
+                        style="font-family: 'Orbitron', sans-serif; position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
                         18</span>
                     <img class="card-img" style="width: 100%; height: 100%; object-fit: cover; display: block;"
                         src="./assets/images/usa.avif" alt="USA Race Track Image">
@@ -156,7 +189,7 @@
                 </div>
                 <div style="padding: 8px 20px 22px;">
                     <p style="margin: 0 0 6px; color: #9a9aab; font-size: 13px; font-weight: 600;">18 - 20 Oct</p>
-                    <h2 style="margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">USA</h2>
+                    <h2 style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">USA</h2>
                 </div>
                 <span class="card-bar"
                     style="position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background-color: #e10600;"></span>
@@ -168,7 +201,7 @@
                 style="position: relative; display: flex; flex-direction: column; background-color: #1f1f2b; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none;">
                 <div style="position: relative; aspect-ratio: 16 / 10; background-color: #000; overflow: hidden;">
                     <span
-                        style="position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
+                        style="font-family: 'Orbitron', sans-serif; position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
                         19</span>
                     <img class="card-img" style="width: 100%; height: 100%; object-fit: cover; display: block;"
                         src="./assets/images/mexico.avif" alt="Mexico Race Track Image">
@@ -178,7 +211,7 @@
                 </div>
                 <div style="padding: 8px 20px 22px;">
                     <p style="margin: 0 0 6px; color: #9a9aab; font-size: 13px; font-weight: 600;">25 - 27 Oct</p>
-                    <h2 style="margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Mexico</h2>
+                    <h2 style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Mexico</h2>
                 </div>
                 <span class="card-bar"
                     style="position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background-color: #e10600;"></span>
@@ -190,7 +223,7 @@
                 style="position: relative; display: flex; flex-direction: column; background-color: #1f1f2b; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none;">
                 <div style="position: relative; aspect-ratio: 16 / 10; background-color: #000; overflow: hidden;">
                     <span
-                        style="position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
+                        style="font-family: 'Orbitron', sans-serif; position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
                         20</span>
                     <img class="card-img" style="width: 100%; height: 100%; object-fit: cover; display: block;"
                         src="./assets/images/brazil.avif" alt="Brazil Race Track Image">
@@ -200,7 +233,7 @@
                 </div>
                 <div style="padding: 8px 20px 22px;">
                     <p style="margin: 0 0 6px; color: #9a9aab; font-size: 13px; font-weight: 600;">06 - 08 Nov</p>
-                    <h2 style="margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Brazil</h2>
+                    <h2 style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Brazil</h2>
                 </div>
                 <span class="card-bar"
                     style="position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background-color: #e10600;"></span>
@@ -212,7 +245,7 @@
                 style="position: relative; display: flex; flex-direction: column; background-color: #1f1f2b; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none;">
                 <div style="position: relative; aspect-ratio: 16 / 10; background-color: #000; overflow: hidden;">
                     <span
-                        style="position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
+                        style="font-family: 'Orbitron', sans-serif; position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
                         21</span>
                     <img class="card-img" style="width: 100%; height: 100%; object-fit: cover; display: block;"
                         src="./assets/images/las-vegas.avif" alt="Las Vegas Race Track Image">
@@ -222,7 +255,7 @@
                 </div>
                 <div style="padding: 8px 20px 22px;">
                     <p style="margin: 0 0 6px; color: #9a9aab; font-size: 13px; font-weight: 600;">19 - 21 Nov</p>
-                    <h2 style="margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Las Vegas</h2>
+                    <h2 style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Las Vegas</h2>
                 </div>
                 <span class="card-bar"
                     style="position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background-color: #e10600;"></span>
@@ -234,7 +267,7 @@
                 style="position: relative; display: flex; flex-direction: column; background-color: #1f1f2b; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none;">
                 <div style="position: relative; aspect-ratio: 16 / 10; background-color: #000; overflow: hidden;">
                     <span
-                        style="position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
+                        style="font-family: 'Orbitron', sans-serif; position: absolute; top: 14px; left: 14px; z-index: 1; background-color: #e10600; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 4px;">ROUND
                         22</span>
                     <img class="card-img" style="width: 100%; height: 100%; object-fit: cover; display: block;"
                         src="./assets/images/qatar.avif" alt="Qatar Race Track Image">
@@ -244,7 +277,7 @@
                 </div>
                 <div style="padding: 8px 20px 22px;">
                     <p style="margin: 0 0 6px; color: #9a9aab; font-size: 13px; font-weight: 600;">27 - 29 Nov</p>
-                    <h2 style="margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Qatar</h2>
+                    <h2 style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.1;">Qatar</h2>
                 </div>
                 <span class="card-bar"
                     style="position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background-color: #e10600;"></span>

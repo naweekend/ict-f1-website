@@ -64,6 +64,28 @@
                 transition: none;
             }
         }
+
+        /* smaller navbar on phones */
+        @media (max-width: 600px) {
+            .nav {
+                padding: 0 14px !important;
+                height: 52px !important;
+            }
+
+            .nav-logo {
+                width: 48px !important;
+            }
+
+            .nav-links {
+                gap: 14px !important;
+                font-size: 10px !important;
+            }
+
+            .nav-link {
+                letter-spacing: 0.04em !important;
+                padding-bottom: 2px !important;
+            }
+        }
     </style>
 </head>
 
@@ -71,12 +93,12 @@
     style="margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; background-color: #15151e; min-height: 100vh; color: #fff;">
 
     <!-- NAV -->
-    <nav
+    <nav class="nav"
         style="position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 0 32px; height: 64px; background-color: #0d0d12; border-bottom: 3px solid #e10600;">
         <a href="index.html">
-            <img style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
+            <img class="nav-logo" style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
         </a>
-        <div style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
+        <div class="nav-links" style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
             <a class="nav-link" href="schedule.html"
                 style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">SCHEDULE</a>
             <a class="nav-link" href="teams.html"
