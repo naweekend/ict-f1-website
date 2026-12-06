@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 | Teams</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <style>
+        .nav-link {
+            border-bottom: 3px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            border-bottom-color: #e10600;
+        }
+
+        .card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .card-img {
+            transition: transform 0.4s ease;
+            transform-origin: left bottom;
+        }
+
+        .card:hover,
+        .card:focus-visible {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px #0008;
+        }
+
+        .card:hover .card-img,
+        .card:focus-visible .card-img {
+            transform: scale(1.04) translateX(8px);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .card,
+            .card-img,
+            .nav-link {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body
+    style="margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; background-color: #15151e; min-height: 100vh; color: #fff;">
+
+    <!-- NAV -->
+    <nav
+        style="position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 0 32px; height: 64px; background-color: #0d0d12; border-bottom: 3px solid #e10600;">
+        <a href="index.html">
+            <img style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
+        </a>
+        <div style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
+            <a class="nav-link" href="schedule.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">SCHEDULE</a>
+            <a class="nav-link" href="teams.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px; border-bottom-color: #e10600;">TEAMS</a>
+            <a class="nav-link" href="drivers.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">DRIVERS</a>
+        </div>
+    </nav>
+
+    <main style="max-width: 1400px; margin: 0 auto; padding: 48px 32px 80px;">
+        <h1
+            style="font-family: 'Orbitron', sans-serif; margin: 0 0 16px; font-size: 3rem; font-weight: 900; padding-left: 18px; border-left: 8px solid #e10600; line-height: 1;">
+            TEAMS 2026</h1>
+        <p style="margin: 0 0 40px; padding-left: 26px; color: #b4b4c2; font-size: 1rem;">Find the current Formula 1
+            teams for the 2026 season.</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr)); gap: 24px;">
+
+            <!-- Mercedes -->
+            <a class="card" href="https://www.formula1.com/en/teams/mercedes"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #0f9c85 0%, #2cf6d4 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/mercedes.avif" alt="Mercedes car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Mercedes</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">George <b
+                                style="font-weight: 800; text-transform: uppercase;">Russell</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Kimi <b
+                                style="font-weight: 800; text-transform: uppercase;">Antonelli</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Ferrari -->
+            <a class="card" href="https://www.formula1.com/en/teams/ferrari"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #6e0010 0%, #e4002b 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/ferrari.avif" alt="Ferrari car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Ferrari</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Charles <b
+                                style="font-weight: 800; text-transform: uppercase;">Leclerc</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Lewis <b
+                                style="font-weight: 800; text-transform: uppercase;">Hamilton</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Red Bull Racing -->
+            <a class="card" href="https://www.formula1.com/en/teams/red-bull-racing"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #1b3470 0%, #3b78d1 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/red-bull-racing.avif" alt="Red Bull Racing car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Red Bull Racing</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Max <b
+                                style="font-weight: 800; text-transform: uppercase;">Verstappen</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Isack <b
+                                style="font-weight: 800; text-transform: uppercase;">Hadjar</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- McLaren -->
+            <a class="card" href="https://www.formula1.com/en/teams/mclaren"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #8f4300 0%, #ff8a00 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/mclaren.avif" alt="McLaren car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        McLaren</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Lando <b
+                                style="font-weight: 800; text-transform: uppercase;">Norris</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Oscar <b
+                                style="font-weight: 800; text-transform: uppercase;">Piastri</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Racing Bulls -->
+            <a class="card" href="https://www.formula1.com/en/teams/racing-bulls"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #1a2f87 0%, #6c8dff 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/racing-bulls.avif" alt="Racing Bulls car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Racing Bulls</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Liam <b
+                                style="font-weight: 800; text-transform: uppercase;">Lawson</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Arvid <b
+                                style="font-weight: 800; text-transform: uppercase;">Lindblad</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Alpine -->
+            <a class="card" href="https://www.formula1.com/en/teams/alpine"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #0b2766 0%, #e0559f 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/alpine.avif" alt="Alpine car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Alpine</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Pierre <b
+                                style="font-weight: 800; text-transform: uppercase;">Gasly</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Franco <b
+                                style="font-weight: 800; text-transform: uppercase;">Colapinto</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Haas F1 Team -->
+            <a class="card" href="https://www.formula1.com/en/teams/haas"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #33363d 0%, #9fa4ab 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/haas.avif" alt="Haas F1 Team car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Haas F1 Team</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Oliver <b
+                                style="font-weight: 800; text-transform: uppercase;">Bearman</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Rafael <b
+                                style="font-weight: 800; text-transform: uppercase;">Camara</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Audi -->
+            <a class="card" href="https://www.formula1.com/en/teams/audi"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #1c1c21 0%, #c8002d 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/audi.avif" alt="Audi car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Audi</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Nico <b
+                                style="font-weight: 800; text-transform: uppercase;">Hulkenberg</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Gabriel <b
+                                style="font-weight: 800; text-transform: uppercase;">Bortoleto</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Williams -->
+            <a class="card" href="https://www.formula1.com/en/teams/williams"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #00266f 0%, #00a6e6 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/williams.avif" alt="Williams car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Williams</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Carlos <b
+                                style="font-weight: 800; text-transform: uppercase;">Sainz</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Alexander <b
+                                style="font-weight: 800; text-transform: uppercase;">Albon</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Aston Martin -->
+            <a class="card" href="https://www.formula1.com/en/teams/aston-martin"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #003d30 0%, #25a37c 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/aston-martin.avif" alt="Aston Martin car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Aston Martin</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Fernando <b
+                                style="font-weight: 800; text-transform: uppercase;">Alonso</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Lance <b
+                                style="font-weight: 800; text-transform: uppercase;">Stroll</b></span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Cadillac -->
+            <a class="card" href="https://www.formula1.com/en/teams/cadillac"
+                style="position: relative; display: block; height: 280px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(135deg, #0e0e12 0%, #92793a 100%);">
+                <div
+                    style="position: absolute; left: 0; right: 0; bottom: 0; height: 58%; background-image: radial-gradient(#ffffff2e 1px, transparent 1.2px); background-size: 6px 6px; -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, transparent 85%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; left: 24px; bottom: 14px; width: 78%; max-height: 62%; object-fit: contain; object-position: left bottom; display: block;"
+                    src="./assets/images/teams/cadillac.avif" alt="Cadillac car">
+                <div style="position: relative; padding: 24px 28px;">
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 12px; font-size: 1.6rem; font-weight: 800; line-height: 1.1; text-shadow: 0 1px 8px #0004;">
+                        Cadillac</h2>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; text-shadow: 0 1px 6px #0005;">
+                        <span style="font-size: 14px; font-weight: 400;">Sergio <b
+                                style="font-weight: 800; text-transform: uppercase;">Perez</b></span>
+                        <span style="font-size: 14px; font-weight: 400;">Valtteri <b
+                                style="font-weight: 800; text-transform: uppercase;">Bottas</b></span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 | Drivers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <style>
+        .nav-link {
+            border-bottom: 3px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            border-bottom-color: #e10600;
+        }
+
+        .card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .card-img {
+            transition: transform 0.4s ease;
+            transform-origin: right bottom;
+        }
+
+        .card:hover,
+        .card:focus-visible {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px #0008;
+        }
+
+        .card:hover .card-img,
+        .card:focus-visible .card-img {
+            transform: scale(1.05);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .card,
+            .card-img,
+            .nav-link {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body
+    style="margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; background-color: #15151e; min-height: 100vh; color: #fff;">
+
+    <!-- NAV -->
+    <nav
+        style="position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 0 32px; height: 64px; background-color: #0d0d12; border-bottom: 3px solid #e10600;">
+        <a href="index.html">
+            <img style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
+        </a>
+        <div style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
+            <a class="nav-link" href="schedule.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">SCHEDULE</a>
+            <a class="nav-link" href="teams.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">TEAMS</a>
+            <a class="nav-link" href="drivers.html"
+                style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px; border-bottom-color: #e10600;">DRIVERS</a>
+        </div>
+    </nav>
+
+    <main style="max-width: 1400px; margin: 0 auto; padding: 48px 32px 80px;">
+        <h1
+            style="font-family: 'Orbitron', sans-serif; margin: 0 0 16px; font-size: 3rem; font-weight: 900; padding-left: 18px; border-left: 8px solid #e10600; line-height: 1;">
+            DRIVERS 2026</h1>
+        <p style="margin: 0 0 40px; padding-left: 26px; color: #b4b4c2; font-size: 1rem;">Meet the 22 drivers on the
+            2026 Formula 1 grid.</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 24px;">
+
+            <!-- George Russell -->
+            <a class="card" href="https://www.formula1.com/en/drivers/george-russell"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #0b7f6c 35%, #2cf6d4 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/1.png" alt="George Russell">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        George</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Russell</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Mercedes</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        63</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/gb.png" alt="GB flag">
+            </a>
+
+            <!-- Kimi Antonelli -->
+            <a class="card" href="https://www.formula1.com/en/drivers/kimi-antonelli"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #0b7f6c 35%, #2cf6d4 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/2.png" alt="Kimi Antonelli">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Kimi</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Antonelli</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Mercedes</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        12</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/it.png" alt="IT flag">
+            </a>
+
+            <!-- Charles Leclerc -->
+            <a class="card" href="https://www.formula1.com/en/drivers/charles-leclerc"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #6e0010 35%, #e4002b 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/3.png" alt="Charles Leclerc">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Charles</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Leclerc</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Ferrari</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        16</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/mc.png" alt="MC flag">
+            </a>
+
+            <!-- Lewis Hamilton -->
+            <a class="card" href="https://www.formula1.com/en/drivers/lewis-hamilton"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #6e0010 35%, #e4002b 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/4.png" alt="Lewis Hamilton">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Lewis</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Hamilton</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Ferrari</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        44</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/gb.png" alt="GB flag">
+            </a>
+
+            <!-- Max Verstappen -->
+            <a class="card" href="https://www.formula1.com/en/drivers/max-verstappen"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #14285c 35%, #3b78d1 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/5.png" alt="Max Verstappen">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Max</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Verstappen</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Red Bull Racing</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        3</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/nl.png" alt="NL flag">
+            </a>
+
+            <!-- Isack Hadjar -->
+            <a class="card" href="https://www.formula1.com/en/drivers/isack-hadjar"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #14285c 35%, #3b78d1 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/6.png" alt="Isack Hadjar">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Isack</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Hadjar</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Red Bull Racing</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        6</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/fr.png" alt="FR flag">
+            </a>
+
+            <!-- Lando Norris -->
+            <a class="card" href="https://www.formula1.com/en/drivers/lando-norris"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #8f4300 35%, #ff8a00 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/7.png" alt="Lando Norris">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Lando</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Norris</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">McLaren</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        1</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/gb.png" alt="GB flag">
+            </a>
+
+            <!-- Oscar Piastri -->
+            <a class="card" href="https://www.formula1.com/en/drivers/oscar-piastri"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #8f4300 35%, #ff8a00 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/8.png" alt="Oscar Piastri">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Oscar</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Piastri</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">McLaren</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        81</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/au.png" alt="AU flag">
+            </a>
+
+            <!-- Liam Lawson -->
+            <a class="card" href="https://www.formula1.com/en/drivers/liam-lawson"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #1a2f87 35%, #6c8dff 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/9.png" alt="Liam Lawson">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Liam</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Lawson</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Racing Bulls</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        30</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/nz.png" alt="NZ flag">
+            </a>
+
+            <!-- Arvid Lindblad -->
+            <a class="card" href="https://www.formula1.com/en/drivers/arvid-lindblad"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #1a2f87 35%, #6c8dff 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/10.png" alt="Arvid Lindblad">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Arvid</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Lindblad</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Racing Bulls</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        41</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/gb.png" alt="GB flag">
+            </a>
+
+            <!-- Pierre Gasly -->
+            <a class="card" href="https://www.formula1.com/en/drivers/pierre-gasly"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #0b2766 35%, #e0559f 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/11.png" alt="Pierre Gasly">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Pierre</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Gasly</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Alpine</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        10</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/fr.png" alt="FR flag">
+            </a>
+
+            <!-- Franco Colapinto -->
+            <a class="card" href="https://www.formula1.com/en/drivers/franco-colapinto"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #0b2766 35%, #e0559f 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/12.png" alt="Franco Colapinto">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Franco</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Colapinto</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Alpine</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        43</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/ar.png" alt="AR flag">
+            </a>
+
+            <!-- Oliver Bearman -->
+            <a class="card" href="https://www.formula1.com/en/drivers/oliver-bearman"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #33363d 35%, #9fa4ab 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/13.png" alt="Oliver Bearman">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Oliver</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Bearman</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Haas F1 Team</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        87</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/gb.png" alt="GB flag">
+            </a>
+
+            <!-- Rafael Camara -->
+            <a class="card" href="https://www.formula1.com/en/drivers/rafael-camara"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #33363d 35%, #9fa4ab 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/14.png" alt="Rafael Camara">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Rafael</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Camara</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Haas F1 Team</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        51</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/br.png" alt="BR flag">
+            </a>
+
+            <!-- Nico Hulkenberg -->
+            <a class="card" href="https://www.formula1.com/en/drivers/nico-hulkenberg"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #1c1c21 35%, #c8002d 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/15.png" alt="Nico Hulkenberg">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Nico</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Hulkenberg</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Audi</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        27</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/de.png" alt="DE flag">
+            </a>
+
+            <!-- Gabriel Bortoleto -->
+            <a class="card" href="https://www.formula1.com/en/drivers/gabriel-bortoleto"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #1c1c21 35%, #c8002d 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/16.png" alt="Gabriel Bortoleto">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Gabriel</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Bortoleto</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Audi</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        5</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/br.png" alt="BR flag">
+            </a>
+
+            <!-- Carlos Sainz -->
+            <a class="card" href="https://www.formula1.com/en/drivers/carlos-sainz"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #00266f 35%, #00a6e6 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/17.png" alt="Carlos Sainz">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Carlos</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Sainz</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Williams</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        55</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/es.png" alt="ES flag">
+            </a>
+
+            <!-- Alexander Albon -->
+            <a class="card" href="https://www.formula1.com/en/drivers/alexander-albon"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #00266f 35%, #00a6e6 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/18.png" alt="Alexander Albon">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Alexander</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Albon</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Williams</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        23</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/th.png" alt="TH flag">
+            </a>
+
+            <!-- Fernando Alonso -->
+            <a class="card" href="https://www.formula1.com/en/drivers/fernando-alonso"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #003d30 35%, #25a37c 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/19.png" alt="Fernando Alonso">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Fernando</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Alonso</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Aston Martin</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        14</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/es.png" alt="ES flag">
+            </a>
+
+            <!-- Lance Stroll -->
+            <a class="card" href="https://www.formula1.com/en/drivers/lance-stroll"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #003d30 35%, #25a37c 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/20.png" alt="Lance Stroll">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Lance</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Stroll</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Aston Martin</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        18</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/ca.png" alt="CA flag">
+            </a>
+
+            <!-- Sergio Perez -->
+            <a class="card" href="https://www.formula1.com/en/drivers/sergio-perez"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #0e0e12 35%, #92793a 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/21.png" alt="Sergio Perez">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Sergio</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Perez</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Cadillac</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        11</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/mx.png" alt="MX flag">
+            </a>
+
+            <!-- Valtteri Bottas -->
+            <a class="card" href="https://www.formula1.com/en/drivers/valtteri-bottas"
+                style="position: relative; display: block; height: 240px; border-radius: 8px; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(90deg, #0e0e12 35%, #92793a 100%);">
+                <div
+                    style="position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background-image: repeating-linear-gradient(0deg, #ffffff22 0, #ffffff22 1px, transparent 1px, transparent 4px); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%); mask-image: linear-gradient(to right, transparent 0%, #000 100%);">
+                </div>
+                <img class="card-img"
+                    style="position: absolute; right: 0; bottom: 0; height: 92%; max-width: 62%; object-fit: contain; object-position: right bottom; display: block;"
+                    src="./assets/images/drivers/22.png" alt="Valtteri Bottas">
+                <div style="position: relative; padding: 22px 24px;">
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 1.15rem; font-weight: 400; line-height: 1.2;">
+                        Valtteri</p>
+                    <h2
+                        style="font-family: 'Orbitron', sans-serif; margin: 0 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.2;">
+                        Bottas</h2>
+                    <p style="margin: 0 0 22px; font-size: 12px; font-weight: 600;">Cadillac</p>
+                    <p
+                        style="font-family: 'Orbitron', sans-serif; margin: 0; font-size: 2rem; font-weight: 800; font-style: italic; line-height: 1;">
+                        77</p>
+                </div>
+                <img style="position: absolute; left: 24px; bottom: 20px; width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 2px solid #fff;"
+                    src="https://flagcdn.com/w80/fi.png" alt="FI flag">
+            </a>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
