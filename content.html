@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 | ICT CONTENT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap"
+    rel="stylesheet">
+  <style>
+    .nav-link {
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      border-bottom-color: #e10600;
+    }
+
+    .btn {
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-red:hover {
+      background-color: #fff !important;
+      color: #e10600 !important;
+    }
+
+    .btn-outline:hover {
+      background-color: #fff !important;
+      color: #15151e !important;
+    }
+
+    .card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-bar {
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 30px #0008;
+    }
+
+    .card:hover .card-bar,
+    .card:focus-visible .card-bar {
+      transform: scaleX(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .card,
+      .card-bar,
+      .nav-link,
+      .btn {
+        transition: none;
+      }
+    }
+
+    /* smaller navbar on phones */
+    @media (max-width: 600px) {
+      .nav {
+        padding: 0 14px !important;
+        height: 52px !important;
+      }
+
+      .nav-logo {
+        width: 48px !important;
+      }
+
+      .nav-links {
+        gap: 14px !important;
+        font-size: 10px !important;
+      }
+
+      .nav-link {
+        letter-spacing: 0.04em !important;
+        padding-bottom: 2px !important;
+      }
+    }
+  </style>
+</head>
+
+<body
+  style="margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; background-color: #15151e; min-height: 100vh; color: #fff;">
+  <nav class="nav"
+    style="position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 0 32px; height: 64px; background-color: #0d0d12; border-bottom: 3px solid #e10600;">
+    <a href="index.html">
+      <img class="nav-logo" style="width: 80px; display: block;" src="./assets/logos/logo.png" alt="F1 Logo">
+    </a>
+    <div class="nav-links" style="display: flex; align-items: center; gap: 30px; font-size: 14px;">
+      <a class="nav-link" href="schedule.html"
+        style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">SCHEDULE</a>
+      <a class="nav-link" href="teams.html"
+        style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">TEAMS</a>
+      <a class="nav-link" href="drivers.html"
+        style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">DRIVERS</a>
+      <a class="nav-link" href="content.html"
+        style="font-family: 'Orbitron', sans-serif; text-decoration: none; color: #fff; font-weight: 700; letter-spacing: 0.08em; padding-bottom: 4px;">CONTENT</a>
+    </div>
+  </nav>
+  <button type="button" style="background-color: darkgreen; color: white; padding: 10px 20px; border: none;">
+    Explore Flowers
+  </button>
+
+  <h1>ORDERED LIST</h1>
+  <ol>
+    <li>Prepare Soil</li>
+    <li>Plant the Seed</li>
+    <li>Water Regularly</li>
+    <li>Provide Sunlight</li>
+  </ol>
+
+  <h2>Contact Us</h2>
+  <form>
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <label for="flower">Favourite Flower:</label>
+    <select id="flower" name="flower">
+      <option>Rose</option>
+      <option>Jasmine</option>
+      <option>Sunflower</option>
+    </select>
+    <br><br>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="4" cols="30"></textarea>
+    <br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <header style="background-color:#e3edcf; text-align:center; padding:10px;">
+    <h1>Green Garden</h1>
+    <p>Plants | Flowers | Garden Care</p>
+  </header>
+
+  <nav style="background-color:darkgreen; text-align:center; padding:10px;">
+    <a href="index.html" style="color:white;">Home</a>
+    &nbsp; | &nbsp;
+    <a href="about.html" style="color:white;">About Us</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Popular Flowers</h2>
+      <p>Learn about flowers and how to care for them.</p>
+    </section>
+  </main>
+
+  <details>
+    <summary>Flower Care Tips</summary>
+    <p>Water plants regularly and provide suitable sunlight.</p>
+  </details>
+  <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+</body>
+
+</html>
